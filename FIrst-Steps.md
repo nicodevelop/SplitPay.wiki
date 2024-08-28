@@ -1,0 +1,1 @@
+Project started from architecture template recommended by google: [architecture-templates](https://github.com/android/architecture-templates)
